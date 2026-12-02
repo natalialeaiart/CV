@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Nataļja Levaškoviča | HR Operations Specialist</title>
-  <meta name="description" content="HR Operations Specialist with 12+ years of HR experience in employee lifecycle management, HR administration, HRIS data, HR reporting and Latvian Labour Law compliance." />
+  <meta name="description" content="HR Operations Specialist with 12+ years of HR experience in employee lifecycle management, HR administration, HRIS data, HR reporting and Latvian Labour Law and GDPR compliance." />
 
   <script type="application/ld+json">
   {
@@ -426,6 +426,29 @@
     }
     .copy-toast.show { opacity: 1; }
 
+
+    /* LANGUAGE SWITCH */
+    html[lang="en"] [lang="lv"], html[lang="lv"] [lang="en"] { display: none !important; }
+    .lang-switch {
+      margin-right: auto;
+      display: inline-flex;
+      border: 1px solid var(--bdc);
+      border-radius: 5px;
+      overflow: hidden;
+    }
+    .lang-switch button {
+      padding: 5px 11px;
+      font-size: 11px;
+      font-weight: 600;
+      font-family: var(--fb);
+      border: 0;
+      background: #fff;
+      color: var(--t3);
+      cursor: pointer;
+    }
+    .lang-switch button + button { border-left: 1px solid var(--bdc); }
+    .lang-switch button.on { background: var(--al); color: var(--a); }
+    
     /* RESPONSIVE */
     @media (max-width: 580px) {
       .cb-row { flex-direction: column; gap: 2px; }
@@ -464,18 +487,23 @@
 
   <!-- PRINT BAR -->
   <div class="print-bar">
-    <button class="btn" onclick="window.print()">Print</button>
-    <button class="btn-dl" id="btn-pdf" title="Opens the print dialog — choose “Save as PDF”">Download PDF</button>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-set-lang="en">EN</button>
+      <button type="button" data-set-lang="lv">LV</button>
+    </div>
+    <button class="btn" onclick="window.print()"><span lang="en">Print</span><span lang="lv">Drukāt</span></button>
+    <button class="btn-dl" id="btn-pdf" title="Opens the print dialog — choose “Save as PDF” / Atver drukas logu — izvēlieties “Saglabāt kā PDF”"><span lang="en">Download PDF</span><span lang="lv">Lejupielādēt PDF</span></button>
   </div>
 
   <!-- HEADER -->
   <div class="header">
     <div class="header-text">
       <h1>Nataļja Levaškoviča</h1>
-      <div class="job-title">HR Operations Specialist</div>
-      <p class="summary">HR professional with 12+ years of experience across HR operations, employee lifecycle management and HR administration in international and large-scale organizations. Experienced in supporting managers and employees, coordinating HR processes, maintaining HRIS data accuracy, preparing workforce reports and ensuring compliance with Latvian Labour Law. Additional hands-on experience in Generative AI, digital projects and AI-assisted development.</p>
+      <div class="job-title"><span lang="en">HR Operations Specialist</span><span lang="lv">Personāla speciāliste</span></div>
+      <p class="summary" lang="en">HR professional with 12+ years of experience across HR operations, employee lifecycle management and HR administration in international and large-scale organizations. Experienced in supporting managers and employees, coordinating HR processes, maintaining HRIS data accuracy, preparing workforce reports and ensuring compliance with Latvian Labour Law and GDPR. Additional hands-on experience in Generative AI, digital projects and AI-assisted development.</p>
+      <p class="summary" lang="lv">Personāla speciāliste ar vairāk nekā 12 gadu pieredzi personāla procesu vadībā, sadarbībā ar vadītājiem, darba tiesību aktu piemērošanā un personāla jautājumu risināšanā lielās organizācijās. Pieredze personāla procesu pilnveidē, darbinieku dzīves cikla vadībā, jaunu darbinieku ievadīšanā darbā, personāla atskaišu sagatavošanā un atbalsta sniegšanā vadītājiem lēmumu pieņemšanā. Padziļinātas zināšanas Latvijas Darba likumā, GDPR prasību ievērošanā un sadarbībā ar dažādām uzņēmuma struktūrvienībām. Papildus ir arī praktiska pieredze ģeneratīvā AI, digitālo projektu un AI atbalstītas izstrādes jomā.</p>
       <div class="contacts">
-        <span id="email-chip" onclick="copyEmail()" title="Click to copy email">
+        <span id="email-chip" onclick="copyEmail()" title="Click to copy email / Noklikšķiniet, lai nokopētu e-pastu">
           <svg viewBox="0 0 16 16"><path d="M2 4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V4zm2 0v.217l4 2.667 4-2.667V4H4zm8 1.783L8 8.45 4 5.783V12h8V5.783z"/></svg>
           natalja.levaskovica@inbox.lv
         </span>
@@ -489,7 +517,7 @@
         </a>
         <span>
           <svg viewBox="0 0 16 16"><path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10zm0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>
-          Riga, Latvia
+          <span lang="en">Riga, Latvia</span><span lang="lv">Rīga, Latvija</span>
         </span>
       </div>
     </div>
@@ -500,21 +528,28 @@
 
   <!-- CORE EXPERTISE -->
   <div class="section">
-    <div class="slabel">Core Expertise</div>
+    <div class="slabel"><span lang="en">Core Expertise</span><span lang="lv">Pamatkompetences</span></div>
     <div class="etags">
-      <span class="etag">HR Operations &amp; Administration</span>
-      <span class="etag">Employee Lifecycle Management</span>
-      <span class="etag">Employee Relations</span>
-      <span class="etag">HRIS &amp; Data Management</span>
-      <span class="etag">Latvian Labour Law Compliance</span>
-      <span class="etag">HR Reporting &amp; Analytics</span>
-      <span class="etag">Stakeholder Management</span>
+      <span class="etag" lang="en">HR Operations &amp; Administration</span>
+      <span class="etag" lang="lv">Personāla procesu administrēšana</span>
+      <span class="etag" lang="en">Employee Lifecycle Management</span>
+      <span class="etag" lang="lv">Darbinieku dzīves cikla vadība</span>
+      <span class="etag" lang="en">Employee Relations</span>
+      <span class="etag" lang="lv">Darba attiecību vadība</span>
+      <span class="etag" lang="en">HRIS &amp; Data Management</span>
+      <span class="etag" lang="lv">Personāla vadības sistēmas un datu pārvaldība</span>
+      <span class="etag" lang="en">Latvian Labour Law &amp; GDPR Compliance</span>
+      <span class="etag" lang="lv">Latvijas Darba likuma un GDPR prasību ievērošana</span>
+      <span class="etag" lang="en">HR Reporting &amp; Analytics</span>
+      <span class="etag" lang="lv">Personāla atskaites un analītika</span>
+      <span class="etag" lang="en">Stakeholder Management</span>
+      <span class="etag" lang="lv">Sadarbība ar vadību un iesaistītajām pusēm</span>
     </div>
   </div>
 
   <!-- SYSTEMS & TOOLS -->
   <div class="section">
-    <div class="slabel">Systems &amp; Tools</div>
+    <div class="slabel"><span lang="en">Systems &amp; Tools</span><span lang="lv">Sistēmas un rīki</span></div>
     <div class="tgrid">
       <span class="tchip">SAP HR</span>
       <span class="tchip">Workday</span>
@@ -524,40 +559,51 @@
       <span class="tchip">SharePoint</span>
       <span class="tchip">Microsoft Teams</span>
     </div>
-    <div class="sublabel">AI &amp; Digital Tools</div>
+    <div class="sublabel"><span lang="en">AI &amp; Digital Tools</span><span lang="lv">AI un digitālie rīki</span></div>
     <div class="tgrid">
-      <span class="tchip alt">LLM Tools: ChatGPT, Claude, Gemini</span>
-      <span class="tchip alt">Python (AI-assisted development)</span>
-      <span class="tchip alt">AI-assisted development &amp; automation</span>
+      <span class="tchip alt" lang="en">LLM Tools: ChatGPT, Claude, Gemini</span>
+      <span class="tchip alt" lang="lv">LLM rīki: ChatGPT, Claude, Gemini</span>
+      <span class="tchip alt" lang="en">Websites built with AI</span>
+      <span class="tchip alt" lang="lv">Tīmekļa vietņu izveide ar AI</span>
+      <span class="tchip alt" lang="en">Telegram bots built with AI</span>
+      <span class="tchip alt" lang="lv">Telegram botu izveide ar AI</span>
+      <span class="tchip alt" lang="en">AI-assisted development &amp; automation</span>
+      <span class="tchip alt" lang="lv">AI atbalstīta izstrāde un automatizācija</span>
     </div>
   </div>
 
   <!-- CAREER BREAK -->
   <div class="section section-compact">
-    <div class="slabel">Career Break</div>
+    <div class="slabel"><span lang="en">Career Break</span><span lang="lv">Karjeras pārtraukums</span></div>
     <div class="cb-row">
-      <p class="cb-text">Career break for family responsibilities, including Parental Leave, alongside independent professional projects and continued development in Generative AI and digital technologies.</p>
-      <span class="exp-dates">Sep 2025 — Nov 2026</span>
+      <p class="cb-text" lang="en">Career break for family responsibilities, including Parental Leave, alongside independent professional projects and continued development in Generative AI and digital technologies.</p>
+      <p class="cb-text" lang="lv">Karjeras pārtraukums ģimenes pienākumu dēļ, tostarp bērna kopšanas atvaļinājums, paralēli strādājot pie neatkarīgiem profesionāliem projektiem un turpinot attīstīties ģeneratīvā AI un digitālo tehnoloģiju jomā.</p>
+      <span class="exp-dates"><span lang="en">Sep 2025 — Nov 2026</span><span lang="lv">2025. gada septembris — 2026. gada novembris</span></span>
     </div>
   </div>
 
   <!-- PROFESSIONAL EXPERIENCE -->
   <div class="section">
-    <div class="slabel">Professional Experience</div>
+    <div class="slabel"><span lang="en">Professional Experience</span><span lang="lv">Darba pieredze</span></div>
 
     <div class="exp-item">
       <div class="dot-col"><div class="dot"></div></div>
       <div class="exp-body">
         <div class="exp-head">
-          <span class="exp-title">HR Operations Specialist</span>
-          <span class="exp-dates">Sep 2022 — Sep 2025</span>
+          <span class="exp-title"><span lang="en">HR Operations Specialist</span><span lang="lv">Personāla speciāliste</span></span>
+          <span class="exp-dates"><span lang="en">Sep 2022 — Sep 2025</span><span lang="lv">2022. gada septembris — 2025. gada septembris</span></span>
         </div>
-        <div class="exp-co">Accenture Baltics · Riga, Latvia</div>
-        <div class="exp-leave">Parental Leave: 2024 — 2025</div>
+        <div class="exp-co">Accenture Baltics · <span lang="en">Riga, Latvia</span><span lang="lv">Rīga, Latvija</span></div>
+        <div class="exp-leave"><span lang="en">Parental Leave: 2024 — 2025</span><span lang="lv">Bērna kopšanas atvaļinājums: 2024 — 2025</span></div>
         <ul class="bullets">
-          <li>Managed employee lifecycle processes, including onboarding, offboarding, internal transfers and promotions, ensuring accurate HRIS records.</li>
-          <li>Acted as the primary HR contact for employees and business group leaders, providing guidance on HR procedures and policies.</li>
-          <li>Prepared HR reports and coordinated with payroll, legal and local management teams to ensure accurate and compliant HR operations.</li>
+          <li lang="en">Managed employee lifecycle processes, including onboarding, offboarding, internal transfers and promotions, ensuring accurate HRIS records.</li>
+          <li lang="en">Acted as the primary HR contact for employees and business group leaders, providing guidance on HR procedures and policies.</li>
+          <li lang="en">Prepared HR reports and coordinated with payroll, legal and local management teams to ensure accurate and compliant HR operations.</li>
+          <li lang="lv">Nodrošināju personāla procesu administrēšanu visā nodarbinātības periodā, tostarp darbinieku pieņemšanu darbā, pārcelšanu amatā, paaugstināšanu amatā un darba attiecību izbeigšanu, uzturot augstu datu kvalitāti personāla vadības sistēmās.</li>
+          <li lang="lv">Sagatavoju personāla un biznesa atskaites, sniedzot vadībai nepieciešamo informāciju lēmumu pieņemšanai.</li>
+          <li lang="lv">Sadarbojos ar algu aprēķina speciālistiem, juridisko nodaļu un struktūrvienību vadītājiem personāla jautājumu risināšanā.</li>
+          <li lang="lv">Konsultēju darbiniekus un vadītājus ikdienas personāla jautājumos.</li>
+          <li lang="lv">Veicināju efektīvu sadarbību starp dažādām uzņēmuma struktūrvienībām, nodrošinot personāla procesu atbilstību uzņēmuma prasībām un mērķiem.</li>
         </ul>
       </div>
     </div>
@@ -566,13 +612,17 @@
       <div class="dot-col"><div class="dot"></div></div>
       <div class="exp-body">
         <div class="exp-head">
-          <span class="exp-title">Human Resources Specialist</span>
-          <span class="exp-dates">Apr 2022 — Jul 2022</span>
+          <span class="exp-title"><span lang="en">Human Resources Specialist</span><span lang="lv">Personāla speciāliste</span></span>
+          <span class="exp-dates"><span lang="en">Apr 2022 — Jul 2022</span><span lang="lv">2022. gada aprīlis — 2022. gada jūlijs</span></span>
         </div>
-        <div class="exp-co">OnAir Entertainment · Riga, Latvia</div>
+        <div class="exp-co">OnAir Entertainment · <span lang="en">Riga, Latvia</span><span lang="lv">Rīga, Latvija</span></div>
         <ul class="bullets">
-          <li>Administered employee lifecycle processes, including onboarding, offboarding, transfers and promotions, maintaining accurate HR system records.</li>
-          <li>Prepared HR reports, coordinated with payroll and local management, and handled employee disciplinary cases in compliance with Latvian Labour Law.</li>
+          <li lang="en">Administered employee lifecycle processes, including onboarding, offboarding, transfers and promotions, maintaining accurate HR system records.</li>
+          <li lang="en">Prepared HR reports, coordinated with payroll and local management, and handled employee disciplinary cases in compliance with Latvian Labour Law.</li>
+          <li lang="lv">Administrēju darbinieku pieņemšanas darbā, pārcelšanas amatā, paaugstināšanas amatā un darba attiecību izbeigšanas procesus, nodrošinot precīzu datu uzturēšanu personāla sistēmās.</li>
+          <li lang="lv">Sagatavoju atskaites personāla un biznesa vajadzībām, sniedzot atbalstu vadītājiem personāla jautājumu risināšanā.</li>
+          <li lang="lv">Sadarbojos ar algu aprēķina speciālistiem un uzņēmuma vadību personāla procesu nodrošināšanā.</li>
+          <li lang="lv">Izskatīju disciplinārlietas un nodrošināju procesu atbilstību Latvijas Darba likuma prasībām.</li>
         </ul>
       </div>
     </div>
@@ -581,17 +631,24 @@
       <div class="dot-col"><div class="dot"></div></div>
       <div class="exp-body">
         <div class="exp-head">
-          <span class="exp-title">Senior HR Specialist</span>
-          <span class="exp-dates">Oct 2012 — Apr 2022</span>
+          <span class="exp-title"><span lang="en">Senior HR Specialist</span><span lang="lv">Vecākā personāla speciāliste</span></span>
+          <span class="exp-dates"><span lang="en">Oct 2012 — Apr 2022</span><span lang="lv">2012. gada oktobris — 2022. gada aprīlis</span></span>
         </div>
-        <div class="exp-co">LDZ Cargo · Riga, Latvia</div>
+        <div class="exp-co">LDZ Cargo · <span lang="en">Riga, Latvia</span><span lang="lv">Rīga, Latvija</span></div>
         <ul class="bullets">
-          <li>Managed end-to-end HR administration and employee lifecycle processes.</li>
-          <li>Coordinated recruitment, onboarding, employee documentation and offboarding.</li>
-          <li>Advised managers and employees on HR procedures, absence management and Latvian Labour Law compliance.</li>
-          <li>Prepared HR reports and maintained accurate employee records in HR systems.</li>
+          <li lang="en">Managed end-to-end HR administration and employee lifecycle processes.</li>
+          <li lang="en">Coordinated recruitment, onboarding, employee documentation and offboarding.</li>
+          <li lang="en">Advised managers and employees on HR procedures, absence management and Latvian Labour Law compliance.</li>
+          <li lang="en">Issued referrals for mandatory health examinations and psychophysiological professional suitability (PPP) assessments, and monitored their validity deadlines.</li>
+          <li lang="en">Prepared HR reports and maintained accurate employee records in HR systems.</li>
+          <li lang="lv">Vadīju pilna cikla personāla atlases procesu, tostarp kandidātu atlasi, interviju organizēšanu, darbinieku pieņemšanu darbā un darba attiecību izbeigšanas procesu koordinēšanu.</li>
+          <li lang="lv">Administrēju prombūtņu uzskaites procesus un konsultēju vadītājus un darbiniekus personāla jautājumos.</li>
+          <li lang="lv">Izsniedzu nosūtījumus uz obligātajām veselības pārbaudēm un psihofizioloģiskās profesionālās piemērotības (PPP) novērtēšanu, kā arī sekoju to derīguma termiņiem.</li>
+          <li lang="lv">Sagatavoju personāla atskaites un analizēju personāla datus vadības vajadzībām.</li>
+          <li lang="lv">Nodrošināju atbilstību Latvijas darba tiesību aktu prasībām ikdienas personāla procesu administrēšanā.</li>
         </ul>
-        <div class="exp-note"><strong>Career progression:</strong> HR Specialist → Senior HR Specialist. Previously: HR Specialist, Daugavpils | Aug 2011 – Oct 2012.</div>
+        <div class="exp-note" lang="en"><strong>Career progression:</strong> HR Specialist → Senior HR Specialist. Previously: HR Specialist, Daugavpils | Aug 2011 – Oct 2012.</div>
+        <div class="exp-note" lang="lv"><strong>Karjeras izaugsme:</strong> tiku paaugstināta no personāla speciālistes amata Daugavpilī (2011. gada augusts – 2012. gada oktobris), kur nodrošināju personāla dokumentācijas administrēšanu, personāla procesu koordinēšanu no darbinieku pieņemšanas darbā līdz darba attiecību izbeigšanai, kā arī atbilstību darba tiesību aktu prasībām.</div>
       </div>
     </div>
 
@@ -599,35 +656,31 @@
 
   <!-- SELECTED AI & DIGITAL PROJECTS -->
   <div class="section">
-    <div class="slabel">Selected AI &amp; Digital Projects</div>
+    <div class="slabel"><span lang="en">Selected AI &amp; Digital Projects</span><span lang="lv">AI un digitālie projekti (izlase)</span></div>
 
     <div class="exp-item">
       <div class="dot-col"><div class="dot"></div></div>
       <div class="exp-body">
         <div class="exp-head">
-          <span class="exp-title">Generative AI &amp; Digital Projects</span>
+          <span class="exp-title"><span lang="en">Generative AI &amp; Digital Projects</span><span lang="lv">Ģeneratīvā AI un digitālie projekti</span></span>
+          <span class="exp-dates"><span lang="en">Sep 2024 — Present</span><span lang="lv">2024. gada septembris — šobrīd</span></span>
         </div>
-        <div class="exp-co">Independent projects</div>
-        <div class="exp-leave">Started during Parental Leave</div>
-
-        <div class="pgroup">International Contract</div>
+        <div class="exp-co"><span lang="en">Learning and hands-on practice in Generative AI</span><span lang="lv">Ģeneratīvā AI apguve un praktisks darbs</span></div>
         <ul class="bullets">
-          <li><strong>AI Visual Content Creator</strong> — AI startup, Cyprus · Remote contract · Oct 2025 – Feb 2026</li>
+          <li lang="en"><strong>AI Visual Content Creator</strong> — AI startup, Cyprus · Oct 2025 – Feb 2026</li>
+          <li lang="lv"><strong>AI vizuālā satura veidotāja</strong> — AI jaunuzņēmums, Kipra · 2025. gada oktobris – 2026. gada februāris</li>
+          <li lang="en">Promotional social media video for Jelgavas novada pašvaldība.</li>
+          <li lang="lv">Reklāmas video sociālajiem tīkliem Jelgavas novada pašvaldībai.</li>
+          <li lang="en">Promotional content for Ogres novada Lāči youth hockey club.</li>
+          <li lang="lv">Reklāmas saturs jauniešu hokeja klubam „Ogres novada Lāči”.</li>
+          <li lang="en">Product videos and visuals for online marketplaces.</li>
+          <li lang="lv">Produktu video un vizuālie materiāli interneta tirdzniecības platformām.</li>
+          <li lang="en">AI-generated visual content and promotional videos for various projects.</li>
+          <li lang="lv">AI ģenerēts vizuālais saturs un reklāmas video dažādiem projektiem.</li>
+          <li lang="en">Telegram bots and websites built with the help of AI tools.</li>
+          <li lang="lv">Telegram boti un tīmekļa vietnes, izveidotas ar AI rīku palīdzību.</li>
         </ul>
-
-        <div class="pgroup">Selected Local Projects</div>
-        <ul class="bullets">
-          <li>Promotional social media video for Jelgavas novada pašvaldība.</li>
-          <li>Promotional content for Ogres novada Lāči youth hockey club.</li>
-        </ul>
-
-        <div class="pgroup">Freelance &amp; Independent Projects</div>
-        <ul class="bullets">
-          <li>Product videos and visuals for online marketplaces.</li>
-          <li>AI-generated visual content and promotional videos for various projects.</li>
-          <li>Telegram bots and websites built using AI-assisted development, including Python and OpenAI API.</li>
-        </ul>
-        <a class="exp-link" href="https://links-nataliale.pages.dev/" target="_blank" rel="noopener">Portfolio &amp; Projects →</a>
+        <a class="exp-link" href="https://links-nataliale.pages.dev/" target="_blank" rel="noopener"><span lang="en">Portfolio &amp; Projects →</span><span lang="lv">Portfolio un projekti →</span></a>
       </div>
     </div>
   </div>
@@ -636,23 +689,28 @@
   <div class="section">
     <div class="two-col">
       <div>
-        <div class="slabel">Education</div>
+        <div class="slabel"><span lang="en">Education</span><span lang="lv">Izglītība</span></div>
         <div class="edu-items">
           <div class="edu-item">
             <div class="edu-marker"></div>
             <div>
-              <div class="edu-degree">Professional Bachelor's Degree in Business Management</div>
-              <div class="edu-school">RISEBA University · Business Management</div>
+              <div class="edu-degree"><span lang="en">Professional Bachelor's Degree in Business Management</span><span lang="lv">Profesionālais bakalaura grāds uzņēmējdarbības vadībā</span></div>
+              <div class="edu-school"><span lang="en">RISEBA University · Business Management</span><span lang="lv">RISEBA Augstskola · Uzņēmējdarbības vadība</span></div>
             </div>
           </div>
         </div>
       </div>
       <div>
-        <div class="slabel">Languages</div>
+        <div class="slabel"><span lang="en">Languages</span><span lang="lv">Valodas</span></div>
         <div class="lang-row">
-          <div class="lang-chip"><strong>Latvian</strong> — Fluent</div>
-          <div class="lang-chip"><strong>Russian</strong> — Native</div>
-          <div class="lang-chip"><strong>English</strong> — B2 Professional Working</div>
+          <div class="lang-chip"><span lang="en"><strong>Latvian</strong> — Fluent</span><span lang="lv"><strong>Latviešu</strong> — teicami</span></div>
+          <div class="lang-chip"><span lang="en"><strong>Russian</strong> — Native</span><span lang="lv"><strong>Krievu</strong> — dzimtā valoda</span></div>
+          <div class="lang-chip"><span lang="en"><strong>English</strong> — B2 Professional Working</span><span lang="lv"><strong>Angļu</strong> — B2, profesionāla lietošana</span></div>
+        </div>
+        <div class="slabel" style="margin-top:14px"><span lang="en">Additional</span><span lang="lv">Papildu informācija</span></div>
+        <div class="add-row">
+          <span class="add-chip" lang="en">Category B Driver's License</span>
+          <span class="add-chip" lang="lv">B kategorijas autovadītāja apliecība</span>
         </div>
       </div>
     </div>
@@ -660,9 +718,32 @@
 
 </div><!-- /page -->
 
-<div class="copy-toast" id="copyToast">Email copied to clipboard</div>
+<div class="copy-toast" id="copyToast"><span lang="en">Email copied to clipboard</span><span lang="lv">E-pasts nokopēts</span></div>
 
 <script>
+  // LANGUAGE SWITCH (EN | LV) — also opens with ?lang=lv
+  const TITLES = {"en": "Nataļja Levaškoviča | HR Operations Specialist", "lv": "Nataļja Levaškoviča | Personāla speciāliste"};
+  const PDF_NAMES = {"en": "Natalja-Levaskovica-HR-CV", "lv": "Natalja-Levaskovica-HR-CV-LV"};
+  function setLang(l) {
+    if (!TITLES[l]) l = 'en';
+    document.documentElement.lang = l;
+    document.title = TITLES[l];
+    document.querySelectorAll('[data-set-lang]').forEach(b => {
+      const on = b.dataset.setLang === l;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-pressed', on);
+    });
+    try { localStorage.setItem('cv-lang', l); } catch (e) {}
+  }
+  function currentLang() { return document.documentElement.lang === 'lv' ? 'lv' : 'en'; }
+  document.querySelectorAll('[data-set-lang]').forEach(b =>
+    b.addEventListener('click', () => setLang(b.dataset.setLang)));
+  (function () {
+    let l = new URLSearchParams(location.search).get('lang');
+    if (!l) { try { l = localStorage.getItem('cv-lang'); } catch (e) {} }
+    setLang(l || 'en');
+  })();
+
 function copyEmail() {
   navigator.clipboard.writeText('natalja.levaskovica@inbox.lv').then(() => {
     const t = document.getElementById('copyToast');
@@ -674,7 +755,7 @@ function copyEmail() {
 document.getElementById('btn-pdf').addEventListener('click', function () {
   // Text-based PDF via the browser's print dialog ("Save as PDF") — selectable and ATS-readable
   const original = document.title;
-  document.title = 'Natalja-Levaskovica-HR-CV';
+  document.title = PDF_NAMES[currentLang()];
   window.print();
   setTimeout(() => { document.title = original; }, 1000);
 });
